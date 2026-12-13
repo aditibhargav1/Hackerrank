@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+code/.env
+log.txt
+output.csv
+*.zip
+agent-trace/
+submission-stage/
+.pytest_cache/
+
+backups/
+code/evaluation/traces/
+code/evaluation/cache/
